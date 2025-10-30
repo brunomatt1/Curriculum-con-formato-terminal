@@ -1,0 +1,1 @@
+# Curriculum-con-formato-terminal
