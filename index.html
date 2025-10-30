@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio terminal</title>
+    <script src="script.js" type="text/javascript" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <main>
+        <div class="header"> bash - Nombre Apellido Portfolio</div>
+        <div class="terminal" id="terminalWindow">
+            <section id="terminal">
+                <div class="command">Successful login - <span class="error" id="date"></span></div>
+                <div class="title">Mi Portfolio</div>
+                Hola! Bienvenidos a mi portafolio, para ver la lista de commandos ingresá <span class="command">help</span>
+            </section>
+            <div class="prompt">
+                <span class="command">$</span> <span class="title">gestuser</span> <input id="promtInput" />
+            </div>
+        </div>
+    </main>
+    <div class="hidden" id="promptClone">
+        <span class="command">$</span> <span class="title">gestuser</span> <span class="promtCloneInput"></span>
+        <div class="promtCloneContent"></div>
+    </div>
+    <div class="hidden" id="help">
+        <div class="sectionTitle">Podes ingresar cualquiera de estos comandos: </div>
+        <div class="indent">
+            <div>
+                <span class="command">about</span>:
+                <div class="indent">Sobre mi</div>
+            </div>
+
+            <div>
+                <span class="command">skills</span>:
+                <div class="indent">Las herramientas con las que trabajo</div>
+            </div>
+            <div>
+                <span class="command">education</span>:
+                <div class="indent">Todo sobre mi formación</div>
+            </div>
+            <div>
+                <span class="command">experience</span>:
+                <div class="indent">Donde trabajé hasta ahora</div>
+            </div>
+            <div>
+                <span class="command">projects</span>:
+                <div class="indent">Un listado de mis proyectos</div>
+            </div>
+            <div>
+                <span class="command">clear</span>:
+                <div class="indent">Borrar el historial de la terminal</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="hidden" id="projects">
+        <div class="sectionTitle">Proyectos: </div>
+        <div class="indent">
+            <span class="title">Proyecto Calculadora </span> - <a rel="noopener" target="_blank"><span class="command">Link a github</span> </a>
+        </div>
+        <div class="indent">
+            <span class="title">Proyecto Inventario </span> - <a rel="noopener" target="_blank"><span class="command">Link a github</span> </a>
+        </div>
+        <div class="indent">
+            <span class="title">Proyecto App de clima </span> - <a rel="noopener" target="_blank"><span class="command">Link a github</span> </a>
+        </div>
+    </div>
+
+    <div class="hidden" id="skills">
+        <div class="sectionTitle">Skills: </div>
+        <div class="indent">
+            <div>
+                <span class="command">Programacion</span>:
+                <div class="indent">
+                    <span class="title">JavaScript.</span>
+                    <span class="title">PHP.</span>
+                    <span class="title">GIT.</span>
+                </div>
+            </div>
+
+            <div>
+                <span class="command">Estilos</span>:
+                <div class="indent">
+                    <span class="title">HTML5.</span>
+                    <span class="title">CSS.</span>
+                </div>
+            </div>
+
+            <div>
+                <span class="command">Bases de datos y entornos</span>:
+                <div class="indent">
+                    <span class="title">MySQL.</span>
+                    <span class="title">Herramientas de BBD.</span>
+                    <span class="title">Servidor local: Laragon.</span>
+
+                </div>
+            </div>
+
+            <div>
+                <span class="command">Idiomas</span>:
+                <div class="indent">
+                    <span class="title">Español</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="hidden" id="about">
+        <div class="sectionTitle">Sobre mi: </div>
+        <div class="indent">
+            Hola! mi nombre es <span class="command">Bruno Ortellado</span> Me considero un programador web junior con conocimientos solidos en el backend y frontend. Experiencia en el uso de JavaScript,PHP,HTML5/CSS3 y bases de datos MySQL. Buscando
+            una oportunidad para aplicar y expandir mis conocimientos.
+        </div>
+    </div>
+
+    <div class="hidden" id="experience">
+        <div class="sectionTitle">Experiencia: </div>
+        <div class="indent">
+            <span class="title">Frontend</span> - <span class="command"></span>
+            <div class="indent">
+                "Desarrollador Frontend enfocado en la creación de interfaces de usuario (UI) accesibles y responsivas, utilizando HTML5 para la estructura semántica y CSS3 para el diseño moderno, incluyendo metodologías como Flexbox/Grid. Dominio de JavaScript para
+                la implementación de lógica del lado del cliente, manejo de la manipulación del DOM y desarrollo de funcionalidades dinámicas e interactivas. Con experiencia en el consumo de APIs REST para integración de datos, lo que me permite contribuir
+                a la experiencia completa del usuario, garantizando usabilidad y alto rendimiento."
+            </div>
+        </div>
+        <div class="indent">
+            <span class="title">Backend DEV </span> - <span class="command"></span>
+            <div class="indent">
+                "Conocimiento en desarrollo Backend utilizando PHP para construir la lógica del servidor, manejar el procesamiento de formularios y gestionar la seguridad básica, como el control de sesiones y autenticación. Experiencia en la gestión y persistencia de
+                datos con MySQL (administrado vía phpMyAdmin), incluyendo la creación de bases de datos, diseño de esquemas relacionales y ejecución de consultas SQL para el manejo eficiente de la información. Utilizo Laragon como entorno de desarrollo
+                local, asegurando la integración fluida de los componentes del servidor y la base de datos." </div>
+        </div>
+    </div>
+
+    <div class="education hidden" id="education">
+        <div class="sectionTitle">Formación: </div>
+        <div class="indent">
+            <span class="title">Ing. Informático - Universidad Autonoma de Asuncion</span> <span class="command">En pausa</span>
+            <div class="indent">
+            </div>
+        </div>
+        <div class="indent">
+            <span class="title">Bachiller Tecnico en Informática: Colegio Pablo L. Avila</span> <span class="command">Finalizado</span>
+            <div class="indent">
+            </div>
+            <div class="indent">
+                <span class="title">Primer, Segundo y Tercer ciclo: Escuela Luciano Cestac</span> <span class="command">Finalizado</span>
+                <div class="indent">
+                </div>
+            </div>
+        </div>
+</body>
+
+</html>
